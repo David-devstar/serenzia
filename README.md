@@ -8,11 +8,62 @@
 
 ## Vista previa
 
-Muestra de la vitrina digital y el catálogo destacado de **Serenzia**:
+Evidencia visual de la plataforma dividida por módulos:
+
+### Tienda digital (vitrina pública)
 
 ![Serenzia — Portada principal de la tienda](docs/screenshots/serenzia-hero.jpg)
+*Portada editorial de la tienda digital.*
 
 ![Serenzia — Sección de piezas destacadas del catálogo](docs/screenshots/serenzia-piezas-destacadas.jpg)
+*Vitrina de piezas destacadas del catálogo.*
+
+### Serenzia Studio (editor visual por bloques)
+
+![Serenzia Studio — Editor de página Inicio](docs/screenshots/studio-inicio.jpg)
+*Editor visual de la página **Inicio** con estructura de bloques y ajustes en tiempo real.*
+
+![Serenzia Studio — Editor de página Tienda](docs/screenshots/studio-tienda.jpg)
+*Personalización de la página **Tienda** y la colección de productos.*
+
+![Serenzia Studio — Editor de página Contacto](docs/screenshots/studio-contacto.jpg)
+*Configuración de la página **Contacto** y llamada a la acción.*
+
+### Panel administrativo
+
+![Panel administrativo — Dashboard principal](docs/screenshots/panel-dashboard.png)
+*Dashboard principal con KPIs, gráfico de ventas recientes y resumen operativo.*
+
+![Panel administrativo — Gestión de productos](docs/screenshots/panel-productos.png)
+*Módulo de gestión del catálogo de productos con filtros por estado y métricas de stock.*
+
+![Panel administrativo — Categorías](docs/screenshots/panel-categorias.png)
+*Listado general y métricas del módulo de categorías.*
+
+![Panel administrativo — Creación de categoría](docs/screenshots/panel-categorias-crear.png)
+*Alta rápida en línea de una nueva categoría.*
+
+![Panel administrativo — Gestión de clientes](docs/screenshots/panel-clientes.png)
+*Directorio de clientes con filtros por estado y resumen de facturación.*
+
+![Panel administrativo — Creación de cliente](docs/screenshots/panel-clientes-crear.png)
+*Registro en línea de un nuevo cliente.*
+
+![Panel administrativo — Editar Empresa](docs/screenshots/panel-editar-empresa.png)
+*Acceso centralizado a **Serenzia Studio** desde la sección Editar Empresa.*
+
+![Panel administrativo — Perfil personal e información de la empresa](docs/screenshots/perfil-usuario-empresa.jpg)
+*Gestión de datos personales, control de visibilidad pública e información legal/comercial del negocio.*
+
+### Reportes y analítica
+
+*(Módulo visualizado con datos de demostración)*
+
+![Reportes y analítica — Resumen e ingresos mensuales](docs/screenshots/panel-reportes-resumen.png)
+*KPIs anuales, evolución de ingresos mensuales y distribución de clientes.*
+
+![Reportes y analítica — Resultados trimestrales y desempeño](docs/screenshots/panel-reportes-detalle.png)
+*Comparativa trimestral (ingresos, gastos y utilidad), índice de desempeño radar, distribución geográfica y top clientes.*
 
 ---
 
