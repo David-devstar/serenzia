@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Build outputs
+dist/
+*/dist/
+dist-ssr/
+*/dist-ssr/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*/.env
+*/.env.*
+!*/.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.local
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local assistant/tooling metadata
+.claude/
+.kilo/
+
+# Temporary local debug / migration scripts with hardcoded dev credentials
+clear_productos.ts
+admin.serenzia/script_fix_tsx.js
+backend/clean_comercios.js
+backend/fix11.js
+backend/migrate_bajas.js
+backend/migrate_clientes.js
+backend/sync_comercios.js
+backend/update_pass.js
+backend/update_schema.js
+backend/test.js
+backend/test[0-9].js
+backend/test[0-9][0-9].js
