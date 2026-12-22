@@ -6,6 +6,16 @@
 
 ---
 
+## Vista previa
+
+Muestra de la vitrina digital y el catálogo destacado de **Serenzia**:
+
+![Serenzia — Portada principal de la tienda](docs/screenshots/serenzia-hero.jpg)
+
+![Serenzia — Sección de piezas destacadas del catálogo](docs/screenshots/serenzia-piezas-destacadas.jpg)
+
+---
+
 ## ¿Para qué sirve?
 
 Permite a cada negocio registrado administrar su propia cuenta, catálogo, clientes, inventario y equipo de trabajo dentro de una misma plataforma:
@@ -74,6 +84,7 @@ serenzia/
 │       ├── services/        # Servicios auxiliares
 │       └── utils/           # Utilidades compartidas
 ├── backend/.env.example     # Plantilla de variables de entorno
+├── docs/screenshots/        # Capturas de muestra incluidas en el README
 └── package.json
 ```
 
